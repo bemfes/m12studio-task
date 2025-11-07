@@ -1,0 +1,177 @@
+*
+    box-sizing: border-box
+
+html
+    font-size: 62.5%
+
+a
+    text-decoration: none
+
+ul
+    list-style-type: none
+
+$white: white
+$black: black
+$grey: rgb(128, 128, 128)
+
+@font-face 
+    font-family: 'Golos'
+    src:  url('../fonts/GolosText-Regular.woff2') format('woff2'), url('../fonts/GolosText-Regular.woff') format('woff'),  url('../fonts/GolosText-Regular.ttf') format('truetype')
+    font-display: swap
+    font-style: normal
+    font-weight: 400
+
+
+body 
+    background: $black
+    font-family: 'Golos'
+    font-size: 1.6rem
+    overflow-x: hidden
+
+main 
+    display: flex
+    justify-content: center
+    align-items: center
+    
+.content 
+    padding: 16.5rem 3rem
+
+.title 
+    color: $white
+    font-size: 12rem
+    text-transform: uppercase
+    text-align: center
+    letter-spacing: -.04em
+    &__img 
+        border-radius: 16rem
+        object-fit: cover
+        object-position: center
+        height: 0.7em
+        max-width: 100%
+
+.content__title
+    margin-bottom: 9.6rem
+
+.text 
+    color: $grey
+    font-size: 2.4rem
+    line-height: 1.25em
+    text-align: center
+
+
+.content__text
+    margin-bottom: 6.4rem
+
+
+.button 
+    border: none
+    display: flex
+    justify-content: center
+    align-items: center
+    text-align: center
+    font-family: 'Golos'
+    cursor: pointer
+    &_corners
+        background: $white 
+        color: $black
+        padding: 2.4rem 2.4rem
+        font-size: 2.4rem
+        position: relative
+        &::before,
+        &::after 
+            content: ''
+            position: absolute
+            width: 2.4rem
+            height: 100%
+            background: $white
+            top: 0
+        &::before 
+            clip-path: polygon(100% 0, 0 50%, 100% 100%)
+            left: -2.4rem
+        &::after 
+            right: -2.4rem
+            clip-path: polygon(0 0, 0 100%, 100% 50%)
+
+.line 
+    height: .2rem
+    width: 100%
+    background: $white 
+
+
+.box-line-btn 
+    position: relative
+    display: flex
+    justify-content: center
+    &__line
+        position: absolute
+        top: 50%
+        left: 50%
+        transform: translate(-50%, -50%)
+        max-width: 121rem
+
+
+@media(max-width: 1750px) 
+    .title 
+        font-size: 10rem
+
+@media(max-width: 1500px) 
+    .title 
+        font-size: 8rem
+
+@media(max-width: 1199px) 
+    .title 
+        font-size: 6rem
+    .button
+        &_corners 
+            padding: 2rem 4rem
+            font-size: 2rem
+
+@media(max-width: 991px) 
+    main 
+        height: 100vh
+    .content 
+        padding: 7rem 2rem
+    .text
+        font-size:  2rem
+    .title 
+        font-size: 5rem
+    .button
+        &_corners 
+            padding: 1.4rem 2.4rem
+
+@media(max-width: 767px) 
+    .title 
+        font-size: 3.8rem
+        &_mb 
+            margin-bottom: 5rem
+    .text
+        font-size:  1.6rem
+        &_mb
+            margin-bottom: 5rem
+    .button
+        &_corners 
+            padding: 1.4rem 2.5rem
+            font-size: 1.6rem
+           
+@media(max-width: 575px)
+    .title 
+        font-size: 2.8rem
+    .text 
+        font-size: 1.2rem
+    .content 
+        padding: 4rem 2rem
+
+@media(max-width: 450px)
+    .title 
+        font-size: 2rem
+    .button
+        &_corners 
+        padding: 1em 2rem
+        font-size: 1.2rem
+    
+   
+    
+
+
+
+
